@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>By. Yuridia | Diseño y Papelería Personalizada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- Fresita voladora con destellitos -->
+  <div class="fresita-voladora-capa" aria-hidden="true">
+    <div class="fresita-voladora">
+      <span class="destello d1">✦</span>
+      <span class="destello d2">✧</span>
+      <span class="destello d3">✦</span>
+      <svg class="fresita-svg" viewBox="0 0 64 64" width="46" height="46">
+        <path d="M32 7c2 0 3.5 1.4 3.5 3.2 0 1.8-1.5 3.3-3.5 3.3s-3.5-1.5-3.5-3.3C28.5 8.4 30 7 32 7z" fill="#68a357" />
+        <path d="M18 17c5-3 10-2 14 1 4-3 9-4 14-1-3 5-8 7-14 5-6 2-11 0-14-5z" fill="#5c9b4b" />
+        <path d="M15 24c0-5 5-8 17-8s17 3 17 8c0 12-9 26-17 33-8-7-17-21-17-33z" fill="#e85a8a" />
+        <path d="M21 22c3-2 7-3 11-3v37c-6-6-11-17-11-26 0-3 0-6 0-8z" fill="#ff7aa6" opacity="0.55" />
+        <circle cx="25" cy="28" r="1.6" fill="#fff3c4" />
+        <circle cx="32" cy="27" r="1.6" fill="#fff3c4" />
+        <circle cx="39" cy="28" r="1.6" fill="#fff3c4" />
+        <circle cx="28" cy="35" r="1.6" fill="#fff3c4" />
+        <circle cx="36" cy="35" r="1.6" fill="#fff3c4" />
+        <circle cx="32" cy="42" r="1.6" fill="#fff3c4" />
+      </svg>
+    </div>
+  </div>
+
+  <header>
+    <div class="nav">
+      <a href="#" class="logo">
+        <img src="img/logo_2027.png" alt="Logotipo de By. Yuridia" class="logo-fresa-img" onerror="this.src='img/logo_2027.jpg';" />
+        <span>By. Yuridia</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#trabajos">Galerías</a></li>
+          <li><a href="#tienda">Tienda</a></li>
+          <li><a href="#promocion">Promoción</a></li>
+          <li><a href="#servicios">Cómo trabajamos</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#redes">Contacto y Redes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="badge">Diseño artesanal y a medida</span>
+        <h1>Creaciones únicas para tu marca, estudio o regalo.</h1>
+        <p>
+          Convertimos tus ideas en productos personalizados.
+          Diseñamos papelería creativa, agendas, invitaciones,
+          pines y detalles especiales para hacer único cada proyecto.
+        </p>
+        <div class="hero-botones">
+          <a href="#tienda" class="btn">Ir a la tienda</a>
+          <a href="#promocion" class="btn btn-secundario">Ver promoción</a>
+        </div>
+      </div>
+
+      <div class="tarjeta-promo">
+        <span class="etiqueta-promo">Catálogo y servicios</span>
+        <h3>Piezas físicas y diseño digital</h3>
+        <ul>
+          <li>• DISEÑO GRÁFICO</li>
+          <li>• PAPELERÍA 3D Y PAPELERÍA CREATIVA</li>
+          <li>• INVITACIONES PERSONALIZADAS</li>
+          <li>• AGENDAS Y LIBRETAS PERSONALIZADAS</li>
+          <li>• PINES METÁLICOS PERSONALIZADOS</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="trabajos" class="bloque">
+      <div class="encabezado-seccion">
+        <div>
+          <h2>Galerías de trabajos</h2>
+          <p class="subtitulo">Haz clic en cualquier fotografía para ver los detalles de acabado en pantalla completa.</p>
+        </div>
+        <div class="filtros">
+          <button class="filtro-btn activo" data-categoria="todos">Todos</button>
+          <button class="filtro-btn" data-categoria="papeleria">Papelería</button>
+          <button class="filtro-btn" data-categoria="personalizados">Pines metálicos</button>
+          <button class="filtro-btn" data-categoria="diseno">Diseño y Papelería Fina</button>
+        </div>
+      </div>
+
+      <div class="grid-trabajos">
+        <!-- Producto 1 -->
+        <article class="tarjeta" data-categoria="papeleria">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Papelería</span>
+            <img class="foto-principal" src="img/agenda_01.png" alt="Agendas personalizadas 2027 con laminado lino" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/agenda_01.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Agendas personalizadas</h3>
+            <p>Formato 2027, laminado lino, hojas de opalina de 120 g y pastas rígidas de 3 mm personalizadas.</p>
+            <div class="tarjeta-acciones">
+              <a href="https://wa.me/529935169463?text=Hola%20By.%20Yuridia%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n%20para%20*Agendas%20personalizadas*." target="_blank" rel="noopener" class="btn btn-cotizar">Solicitar cotización</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="tarjeta" data-categoria="papeleria">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Papelería</span>
+            <img class="foto-principal" src="img/Sin título-9.png" alt="Libretas personalizadas tamaño media carta" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/libreta_1.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Libretas y cuadernos</h3>
+            <p>Libretas personalizadas tamaño media carta con interiores en papel de 75 g o 120 g a tu elección.</p>
+            <div class="tarjeta-acciones">
+              <a href="https://wa.me/529935169463?text=Hola%20By.%20Yuridia%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n%20para%20*Libretas%20y%20cuadernos%20personalizados*." target="_blank" rel="noopener" class="btn btn-cotizar">Solicitar cotización</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="tarjeta" data-categoria="papeleria">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Profesional</span>
+            <img class="foto-principal" src="img/recetario_1.png" alt="Recetarios médicos impresos en opalina" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/recetario_1.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Recetarios médicos</h3>
+            <p>Impresión nítida en papel opalina de 120 g con diseño libre adaptado a tu identidad profesional.</p>
+            <div class="tarjeta-acciones">
+              <a href="https://wa.me/529935169463?text=Hola%20By.%20Yuridia%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n%20para%20*Recetarios%20m%C3%A9dicos*." target="_blank" rel="noopener" class="btn btn-cotizar">Solicitar cotización</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 4 -->
+        <article class="tarjeta" data-categoria="diseno">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Eventos</span>
+            <img class="foto-principal" src="img/inv_06.png" alt="Invitaciones y papelería fina para eventos" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/inv_06.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Papelería fina</h3>
+            <p>Invitaciones, recuerdos, letras 3D y tarjetería fina elaborada con cuidado para tus celebraciones.</p>
+            <div class="tarjeta-acciones">
+              <a href="https://wa.me/529935169463?text=Hola%20By.%20Yuridia%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n%20para%20*Papeler%C3%ADa%20fina%20e%20invitaciones*." target="_blank" rel="noopener" class="btn btn-cotizar">Solicitar cotización</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 5 -->
+        <article class="tarjeta" data-categoria="personalizados">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Pines</span>
+            <img class="foto-principal" src="img/pines_02.jpg" alt="Pines metálicos personalizados a todo color" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/pines_02.jpg</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Pines metálicos personalizados</h3>
+            <p>Pines impresos a color con gran definición, ideales para marcas, regalos, eventos o colección.</p>
+            <div class="tarjeta-acciones">
+              <a href="https://wa.me/529935169463?text=Hola%20By.%20Yuridia%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n%20para%20*Pines%20met%C3%A1licos%20personalizados*." target="_blank" rel="noopener" class="btn btn-cotizar">Solicitar cotización</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 6 -->
+        <article class="tarjeta" data-categoria="diseno">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Digital</span>
+            <img class="foto-principal" src="img/agenda_10.png" alt="Diseño gráfico digital y archivos imprimibles" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/agenda_10.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Diseño gráfico digital</h3>
+            <p>Archivos imprimibles, vectores y piezas gráficas a medida para potenciar tu marca o proyecto.</p>
+            <div class="tarjeta-acciones">
+              <a href="https://wa.me/529935169463?text=Hola%20By.%20Yuridia%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n%20para%20*Dise%C3%B1o%20gr%C3%A1fico%20digital*." target="_blank" rel="noopener" class="btn btn-cotizar">Solicitar cotización</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tienda: 3 artículos más solicitados con galería de 3 fotos y precio por unidad -->
+    <section id="tienda" class="bloque">
+      <div class="encabezado-seccion">
+        <div>
+          <h2>Tienda · Los más solicitados</h2>
+          <p class="subtitulo">Explora las 3 fotografías de cada artículo, elige el tamaño o cantidad y envía tu pedido directo a WhatsApp.</p>
+        </div>
+      </div>
+
+      <div class="grid-tienda">
+        <!-- Artículo 1: Agendas en Preventa -->
+        <article class="tarjeta-tienda" data-producto="Agenda Personalizada 2027 (Preventa)" data-precio="550">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Preventa</span>
+            <img class="foto-principal" src="img/agenda_2027.png" alt="Agenda Personalizada 2027 - Vista 1" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/agenda_2027.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="miniaturas-galeria" aria-label="Galería de 3 fotos de Agenda Personalizada 2027">
+            <button type="button" class="miniatura-btn activa" data-src="img/agenda_01.png" data-alt="Agenda Personalizada 2027 - Vista 1">
+              <img src="img/agenda_01.png" alt="Miniatura 1 de Agenda 2027" />
+            </button>
+            <button type="button" class="miniatura-btn" data-src="img/agenda_001.png" data-alt="Agenda Personalizada 2027 - Vista 2">
+              <img src="img/agenda_001.png" alt="Miniatura 2 de Agenda 2027" />
+            </button>
+            <button type="button" class="miniatura-btn" data-src="img/agenda_002.png" data-alt="Agenda Personalizada 2027 - Vista 3">
+              <img src="img/agenda_002.png" alt="Miniatura 3 de Agenda 2027" />
+            </button>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Agenda Personalizada 2027</h3>
+            <p>Totalmente personalizada. Portada rígida con laminado lino y hojas interiores en opalina de 120 g.</p>
+            <div class="precio-fila">
+              <span class="precio-articulo">$550.00 MXN</span>
+              <span class="nota-envio">Preventa · por unidad</span>
+            </div>
+            <div class="controles-compra">
+              <div class="cantidad-selector">
+                <button type="button" class="cantidad-btn restar" aria-label="Disminuir cantidad">−</button>
+                <span class="cantidad-valor">1</span>
+                <button type="button" class="cantidad-btn sumar" aria-label="Aumentar cantidad">+</button>
+              </div>
+              <span class="subtotal-texto">Total: $550.00 MXN</span>
+            </div>
+            <div class="tarjeta-acciones">
+              <a href="#" target="_blank" rel="noopener" class="btn btn-cotizar btn-pedir-wa">Pedir por WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artículo 2: Pines Metálicos Personalizados con selector de tamaño -->
+        <article class="tarjeta-tienda" data-producto="Pines Metálicos" data-precio="10">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Personalizados</span>
+            <img class="foto-principal" src="img/pines_2027.png" alt="Pines Metálicos  - Vista 1" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/pines_2027.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="miniaturas-galeria" aria-label="Galería de 3 fotos de Pines Metálicos Personalizados">
+            <button type="button" class="miniatura-btn activa" data-src="img/pines_2027.png" data-alt="Pines Metálicos Personalizados - Vista 1">
+              <img src="img/pines_2027.png" alt="Miniatura 1 de Pines Metálicos" />
+            </button>
+            <button type="button" class="miniatura-btn" data-src="img/pines_01.png" data-alt="Pines Metálicos Personalizados - Vista 2">
+              <img src="img/pines_01.png" alt="Miniatura 2 de Pines Metálicos" />
+            </button>
+            <button type="button" class="miniatura-btn" data-src="img/pines_02.png" data-alt="Pines Metálicos Personalizados - Vista 3">
+              <img src="img/pines_02.png" alt="Miniatura 3 de Pines Metálicos" />
+            </button>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Pines Metálicos Personalizados</h3>
+            <p>Totalmente personalizados a todo color con acabado brillante. Productos PinesTab. Elige el diámetro que prefieras:</p>
+            <div class="precio-fila">
+              <span class="precio-articulo">$10.00 MXN</span>
+              <span class="nota-envio">Por unidad</span>
+            </div>
+            <div class="selector-variante">
+              <label for="tamano-pin">Selecciona el tamaño:</label>
+              <select id="tamano-pin" class="select-tamano">
+                <option value="10" data-etiqueta="3.2 cm">Medida 3.2 cm — $10.00 c/u</option>
+                <option value="15" data-etiqueta="4.4 cm">Medida 4.4 cm — $15.00 c/u</option>
+                <option value="25" data-etiqueta="5.8 cm">Medida 5.8 cm — $25.00 c/u</option>
+              </select>
+            </div>
+            <div class="controles-compra">
+              <div class="cantidad-selector">
+                <button type="button" class="cantidad-btn restar" aria-label="Disminuir cantidad">−</button>
+                <span class="cantidad-valor">1</span>
+                <button type="button" class="cantidad-btn sumar" aria-label="Aumentar cantidad">+</button>
+              </div>
+              <span class="subtotal-texto">Total: $10.00 MXN</span>
+            </div>
+            <div class="tarjeta-acciones">
+              <a href="#" target="_blank" rel="noopener" class="btn btn-cotizar btn-pedir-wa">Pedir por WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Artículo 3: Libreta Media Carta Personalizada -->
+        <article class="tarjeta-tienda" data-producto="Libreta Media Carta Personalizada" data-precio="380">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Favorito</span>
+            <img class="foto-principal" src="img/libreta_380.png" alt="Libreta Media Carta Personalizada - Vista 1" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/libreta_380.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="miniaturas-galeria" aria-label="Galería de 3 fotos de Libreta Media Carta Personalizada">
+            <button type="button" class="miniatura-btn activa" data-src="img/libreta_380.png" data-alt="Libreta Media Carta Personalizada - Vista 1">
+              <img src="img/libreta_380.png" alt="Miniatura 1 de Libreta Media Carta" />
+            </button>
+            <button type="button" class="miniatura-btn" data-src="img/libreta_38001.png" data-alt="Libreta Media Carta Personalizada - Vista 2">
+              <img src="img/libreta_38001.png" alt="Miniatura 2 de Libreta Media Carta" />
+            </button>
+            <button type="button" class="miniatura-btn" data-src="img/libreta_38002.png" data-alt="Libreta Media Carta Personalizada - Vista 3">
+              <img src="img/libreta_38002.png" alt="Miniatura 3 de Libreta Media Carta" />
+            </button>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Libreta Media Carta Personalizada</h3>
+            <p>Ideal para tus apuntes, estudio o regalo. Portada totalmente personalizada e interiores a elección.</p>
+            <div class="precio-fila">
+              <span class="precio-articulo">$380.00 MXN</span>
+              <span class="nota-envio">Por unidad</span>
+            </div>
+            <div class="controles-compra">
+              <div class="cantidad-selector">
+                <button type="button" class="cantidad-btn restar" aria-label="Disminuir cantidad">−</button>
+                <span class="cantidad-valor">1</span>
+                <button type="button" class="cantidad-btn sumar" aria-label="Aumentar cantidad">+</button>
+              </div>
+              <span class="subtotal-texto">Total: $180.00 MXN</span>
+            </div>
+            <div class="tarjeta-acciones">
+              <a href="#" target="_blank" rel="noopener" class="btn btn-cotizar btn-pedir-wa">Pedir por WhatsApp</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Espacio especial de Promoción con galería de 3 imágenes -->
+      <div id="promocion" class="banner-promocion tarjeta-tienda" data-producto="Promoción: Libreta Emprendedora" data-precio="280">
+        <div class="promo-galeria-col">
+          <div class="foto-cuadrada-wrap">
+            <span class="etiqueta-foto">Promoción especial</span>
+            <img class="foto-principal" src="img/emprende_001.png" alt="Libreta Emprendedora en promoción - Vista 1" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="foto-placeholder">Imagen:<br /><code>img/emprende_002.png</code></div>
+            <span class="zoom-indicador">🔍 Ampliar foto</span>
+          </div>
+          <div class="miniaturas-galeria" aria-label="Galería de 3 fotos de Promoción Libreta Emprendedora">
+            <button type="button" class="miniatura-btn activa" data-src="img/emprende_002.png" data-alt="Libreta Emprendedora en promoción - Vista 1">
+              <img src="img/emprende_002.png" alt="Miniatura 1 de Libreta Emprendedora" />
+            </button>
+            <button type="button" class="miniatura-btn" data-src="img/emprende_003.png" data-alt="Libreta Emprendedora en promoción - Vista 2">
+              <img src="img/emprende_003.png" alt="Miniatura 2 de Libreta Emprendedora" />
+            </button>
+            <button type="button" class="miniatura-btn" data-src="img/emprende_004.png" data-alt="Libreta Emprendedora en promoción - Vista 3">
+              <img src="img/emprende_004.png" alt="Miniatura 3 de Libreta Emprendedora" />
+            </button>
+          </div>
+        </div>
+
+        <div class="promo-info-col">
+          <span class="badge-oferta">✦ Promoción por tiempo limitado</span>
+          <h3>Libreta Emprendedora</h3>
+          <p>
+            Organiza tus pedidos, finanzas, inventario y metas de tu negocio en un solo lugar.
+            Incluye portada personalizada con el logotipo o nombre de tu marca y acabados de alta resistencia.
+          </p>
+          <div class="promo-precio-destacado">
+            <span class="precio-oferta">$280.00 MXN</span>
+            <span class="precio-etiqueta">Precio especial por unidad</span>
+          </div>
+          <div class="controles-compra">
+            <div class="cantidad-selector">
+              <button type="button" class="cantidad-btn restar" aria-label="Disminuir cantidad">−</button>
+              <span class="cantidad-valor">1</span>
+              <button type="button" class="cantidad-btn sumar" aria-label="Aumentar cantidad">+</button>
+            </div>
+            <span class="subtotal-texto">Total: $280.00 MXN</span>
+          </div>
+          <div class="tarjeta-acciones">
+            <a href="#" target="_blank" rel="noopener" class="btn btn-cotizar btn-pedir-wa">Aprovechar promoción por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="bloque">
+      <div class="banda-servicios">
+        <h2>¿Cómo trabajamos tu pedido?</h2>
+        <div class="grid-pasos">
+          <div>
+            <strong>1. Cuéntame tu idea</strong>
+            <p>Escríbeme por WhatsApp o correo y dime qué pieza o diseño necesitas.</p>
+          </div>
+          <div>
+            <strong>2. Revisamos el diseño</strong>
+            <p>Cuidamos colores, textos y detalles antes de preparar tu pedido.</p>
+          </div>
+          <div>
+            <strong>3. Listo para entregar</strong>
+            <p>Recibe tu producto personalizado o tus archivos digitales sin complicaciones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Testimonios -->
+    <section id="testimonios" class="bloque">
+      <div class="encabezado-seccion">
+        <div>
+          <h2>Lo que dicen nuestros clientes</h2>
+          <p class="subtitulo">Experiencias reales de quienes ya confiaron en By. Yuridia para sus proyectos y regalos.</p>
+        </div>
+      </div>
+
+      <div class="grid-testimonios">
+        <article class="tarjeta-testimonio">
+          <div class="estrellas" aria-label="Calificación de 5 de 5 estrellas">★★★★★</div>
+          <p class="texto-testimonio">
+            "Pedí mi agenda personalizada y quedé enamorada de la calidad de las hojas y el acabado lino de la portada. Cada detalle estuvo tal cual lo imaginé."
+          </p>
+          <div class="autor-testimonio">
+            <span class="avatar-iniciales"></span>
+            <div>
+              <strong>Mariana Castellanos</strong>
+              <span>Agenda personalizada 2027</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta-testimonio">
+          <div class="estrellas" aria-label="Calificación de 5 de 5 estrellas">★★★★★</div>
+          <p class="texto-testimonio">
+            "Mandamos a hacer pines metálicos con el logotipo de nuestro emprendimiento y la nitidez de los colores superó nuestras expectativas. Súper recomendada."
+          </p>
+          <div class="autor-testimonio">
+            <span class="avatar-iniciales"></span>
+            <div>
+              <strong>Dr. Roberto Méndez</strong>
+              <span>Pines metálicos y recetarios</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta-testimonio">
+          <div class="estrellas" aria-label="Calificación de 5 de 5 estrellas">★★★★★</div>
+          <p class="texto-testimonio">
+            "Excelente atención desde el primer mensaje. Nos ayudó con el diseño de las invitaciones y las letras 3D para nuestro evento y todo llegó a tiempo."
+          </p>
+          <div class="autor-testimonio">
+            <span class="avatar-iniciales"></span>
+            <div>
+              <strong>Andrea López</strong>
+              <span>Papelería fina para eventos</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="redes" class="bloque">
+      <div class="contacto-box">
+        <div class="contacto-info">
+          <h2>Contacto y Redes</h2>
+          <p>C.P. 86220, Nacajuca, Tab. / Villahermosa, Tabasco</p>
+          <p class="dato-contacto">Tel. / WhatsApp: <strong>+52 993 516 9463</strong> • Correo: <strong>by.yuridia@gmail.com</strong></p>
+        </div>
+        <div class="botones-redes">
+          <a href="https://wa.me/529935169463?text=Hola%20By.%20Yuridia%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido." target="_blank" rel="noopener" class="btn">WhatsApp</a>
+          <a href="https://share.google/F3kxh9ln7dtTrlftl" target="_blank" rel="noopener" class="btn btn-secundario">Ubicación / Maps</a>
+          <a href="mailto:by.yuridia@gmail.com?subject=Cotizaci%C3%B3n%20-%20By.%20Yuridia" class="btn btn-secundario">Correo</a>
+          <a href="https://www.instagram.com/by.yuridia?lqvp=MWFicHd6OWlnOHM4NA%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="btn btn-secundario">Instagram</a>
+          <a href="https://www.facebook.com/share/14sGPDWzsWr/?mibextid=wwXIfr" target="_blank" rel="noopener" class="btn btn-secundario">By.Yuridia</a>
+          <a href="https://www.facebook.com/share/1KfT6MieGD/?mibextid=wwXIfr" target="_blank" rel="noopener" class="btn btn-secundario">Creative Design</a>
+          <a href="https://www.behance.net/karenyuridiamastrian" target="_blank" rel="noopener" class="btn btn-secundario">Behance</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2027 By. Yuridia • Creative Design. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp con destellos -->
+  <a
+    href="https://wa.me/529935169463?text=Hola%20By.%20Yuridia%2C%20estoy%20visitando%20tu%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20cotizar%20un%20producto."
+    class="whatsapp-flotante"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chatear por WhatsApp con By. Yuridia"
+  >
+    <span class="wa-destello wd1" aria-hidden="true">✦</span>
+    <span class="wa-destello wd2" aria-hidden="true">✧</span>
+    <span class="wa-destello wd3" aria-hidden="true">✦</span>
+    <span class="wa-brillo" aria-hidden="true"></span>
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.1 28.8l6.58-1.726a12.74 12.74 0 0 0 6.324 1.676h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.636-3.75-9.054A12.714 12.714 0 0 0 16.004 3.2zm0 23.386h-.004a10.6 10.6 0 0 1-5.404-1.48l-.388-.23-3.904 1.024 1.042-3.806-.252-.402a10.575 10.575 0 0 1-1.622-5.642c0-5.856 4.764-10.62 10.626-10.62 2.836 0 5.502 1.106 7.506 3.112a10.553 10.553 0 0 1 3.108 7.512c0 5.858-4.764 10.632-10.714 10.632zm5.826-7.954c-.32-.16-1.89-.932-2.182-1.038-.292-.106-.506-.16-.718.16-.214.32-.826 1.038-1.012 1.252-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.492.14-.652.144-.144.32-.372.48-.558.16-.186.212-.32.32-.532.106-.214.054-.4-.026-.558-.08-.16-.718-1.732-.984-2.372-.26-.622-.524-.538-.718-.548l-.612-.01c-.214 0-.56.08-.852.4-.292.32-1.118 1.092-1.118 2.664s1.144 3.09 1.304 3.304c.16.212 2.252 3.438 5.456 4.822.762.328 1.356.524 1.82.672.764.242 1.46.208 2.01.126.614-.092 1.89-.772 2.156-1.518.266-.746.266-1.384.186-1.518-.08-.134-.292-.214-.612-.374z"/>
+    </svg>
+    <span class="whatsapp-texto">¿Cotizamos tu idea?</span>
+  </a>
+
+  <!-- Visor de galería mejorado -->
+  <div id="visor-imagen" class="visor-modal" aria-hidden="true" role="dialog" aria-label="Vista ampliada de fotografía">
+    <button type="button" id="cerrar-visor" class="visor-cerrar" aria-label="Cerrar vista ampliada">✕</button>
+    <div class="visor-contenido">
+      <img id="visor-foto" src="" alt="Vista ampliada" />
+      <p id="visor-caption" class="visor-caption"></p>
+    </div>
+  </div>
+
+  <script>
+    const WA_NUMERO = '529935169463';
+
+    // Filtros de la galería de trabajos
+    const botones = document.querySelectorAll('.filtro-btn');
+    const tarjetas = document.querySelectorAll('.tarjeta');
+
+    botones.forEach((boton) => {
+      boton.addEventListener('click', () => {
+        botones.forEach((b) => b.classList.remove('activo'));
+        boton.classList.add('activo');
+
+        const categoria = boton.dataset.categoria;
+        tarjetas.forEach((tarjeta) => {
+          const mostrar = categoria === 'todos' || tarjeta.dataset.categoria === categoria;
+          tarjeta.style.display = mostrar ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Tienda y Promoción: galería de 3 fotos, selector de tamaño, cantidad y enlace directo a WhatsApp
+    document.querySelectorAll('.tarjeta-tienda').forEach((card) => {
+      const productoBase = card.dataset.producto;
+      let precioUnitario = Number(card.dataset.precio);
+      let detalleVariante = '';
+
+      const fotoPrincipal = card.querySelector('.foto-principal');
+      const placeholder = card.querySelector('.foto-placeholder');
+      const miniaturas = card.querySelectorAll('.miniatura-btn');
+      const precioArticuloEl = card.querySelector('.precio-articulo');
+      const selectTamano = card.querySelector('.select-tamano');
+      const valorEl = card.querySelector('.cantidad-valor');
+      const subtotalEl = card.querySelector('.subtotal-texto');
+      const btnRestar = card.querySelector('.restar');
+      const btnSumar = card.querySelector('.sumar');
+      const btnPedir = card.querySelector('.btn-pedir-wa');
+
+      let cantidad = 1;
+
+      // Cambio entre las 3 fotografías del producto
+      miniaturas.forEach((btnMini) => {
+        btnMini.addEventListener('click', () => {
+          miniaturas.forEach((b) => b.classList.remove('activa'));
+          btnMini.classList.add('activa');
+
+          if (placeholder) placeholder.style.display = 'none';
+          fotoPrincipal.style.display = 'block';
+          fotoPrincipal.src = btnMini.dataset.src;
+          fotoPrincipal.alt = btnMini.dataset.alt;
+          if (placeholder) {
+            placeholder.innerHTML = `Imagen:<br /><code>${btnMini.dataset.src}</code>`;
+          }
+        });
+      });
+
+      function formatearMoneda(valor) {
+        return `$${valor.toLocaleString('es-MX', {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        })} MXN`;
+      }
+
+      function actualizarTarjeta() {
+        if (selectTamano) {
+          const opcionSeleccionada = selectTamano.options[selectTamano.selectedIndex];
+          precioUnitario = Number(opcionSeleccionada.value);
+          detalleVariante = ` (${opcionSeleccionada.dataset.etiqueta})`;
+          if (precioArticuloEl) {
+            precioArticuloEl.textContent = formatearMoneda(precioUnitario);
+          }
+        }
+
+        const total = cantidad * precioUnitario;
+        valorEl.textContent = cantidad;
+        subtotalEl.textContent = `Total: ${formatearMoneda(total)}`;
+
+        const mensaje = `Hola By. Yuridia, me gustaría realizar el siguiente pedido:\n• Producto: *${productoBase}${detalleVariante}*\n• Cantidad: *${cantidad}*\n• Precio unitario: ${formatearMoneda(precioUnitario)}\n• Total estimado: *${formatearMoneda(total)}*`;
+        btnPedir.href = `https://wa.me/${WA_NUMERO}?text=${encodeURIComponent(mensaje)}`;
+      }
+
+      if (selectTamano) {
+        selectTamano.addEventListener('change', actualizarTarjeta);
+      }
+
+      btnRestar.addEventListener('click', () => {
+        if (cantidad > 1) {
+          cantidad -= 1;
+          actualizarTarjeta();
+        }
+      });
+
+      btnSumar.addEventListener('click', () => {
+        cantidad += 1;
+        actualizarTarjeta();
+      });
+
+      actualizarTarjeta();
+    });
+
+    // Visor modal para ampliar cualquier foto
+    const visor = document.getElementById('visor-imagen');
+    const visorFoto = document.getElementById('visor-foto');
+    const visorCaption = document.getElementById('visor-caption');
+    const cerrarVisor = document.getElementById('cerrar-visor');
+
+    document.querySelectorAll('.foto-cuadrada-wrap').forEach((contenedor) => {
+      contenedor.addEventListener('click', () => {
+        const foto = contenedor.querySelector('.foto-principal');
+        if (!foto || !foto.src || foto.style.display === 'none') return;
+        visorFoto.src = foto.src;
+        visorFoto.alt = foto.alt;
+        visorCaption.textContent = foto.alt;
+        visor.classList.add('abierto');
+        visor.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    function ocultarVisor() {
+      visor.classList.remove('abierto');
+      visor.setAttribute('aria-hidden', 'true');
+      visorFoto.src = '';
+      visorCaption.textContent = '';
+    }
+
+    cerrarVisor.addEventListener('click', ocultarVisor);
+    visor.addEventListener('click', (e) => {
+      if (e.target === visor) ocultarVisor();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && visor.classList.contains('abierto')) {
+        ocultarVisor();
+      }
+    });
+  </script>
+</body>
+</html>
